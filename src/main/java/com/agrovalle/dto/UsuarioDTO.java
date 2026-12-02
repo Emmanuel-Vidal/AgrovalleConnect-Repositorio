@@ -5,6 +5,7 @@ public class UsuarioDTO {
     private String cedula;
     private String nombre;
     private String correo;
+    private String password;
     private String rol;
 
     public UsuarioDTO() {
@@ -14,11 +15,13 @@ public class UsuarioDTO {
             String cedula,
             String nombre,
             String correo,
+            String password,
             String rol) {
 
         this.cedula = cedula;
         this.nombre = nombre;
         this.correo = correo;
+        this.password = password;
         this.rol = rol;
     }
 
@@ -52,5 +55,11 @@ public class UsuarioDTO {
 
     public void setRol(String rol) {
         this.rol = rol;
+    }
+    public String getPassword() {
+    return password;
+    }
+     public void setPassword(String password) {
+    this.password = password;
     }
 }

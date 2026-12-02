@@ -11,6 +11,7 @@ public class UsuarioMapper {
                 usuario.getCedula(),
                 usuario.getNombre(),
                 usuario.getCorreo(),
+                usuario.getPassword(),
                 usuario.getRol()
         );
     }
@@ -22,6 +23,7 @@ public class UsuarioMapper {
         usuario.setCedula(dto.getCedula());
         usuario.setNombre(dto.getNombre());
         usuario.setCorreo(dto.getCorreo());
+        usuario.setPassword(dto.getPassword());
         usuario.setRol(dto.getRol());
 
         return usuario;

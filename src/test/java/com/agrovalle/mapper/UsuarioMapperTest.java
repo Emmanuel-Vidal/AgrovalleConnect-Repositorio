@@ -34,6 +34,7 @@ class UsuarioMapperTest {
                 "123",
                 "Emmanuel",
                 "emmanuel@test.com",
+                "123456",
                 "AGRICULTOR"
         );
 
