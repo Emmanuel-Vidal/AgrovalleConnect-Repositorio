@@ -17,10 +17,15 @@ import static org.mockito.Mockito.*;
 
 import java.util.Optional;
 
+import org.springframework.context.ApplicationEventPublisher;
+
 class ProductoServiceTest {
 
     @Mock
     private ProductoRepository productoRepository;
+
+    @Mock
+    private ApplicationEventPublisher eventPublisher;
 
     @InjectMocks
     private ProductoService productoService;
