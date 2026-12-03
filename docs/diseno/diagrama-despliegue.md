@@ -10,5 +10,5 @@ Ilustra la infraestructura física y lógica donde se ejecuta la aplicación en 
 graph TD
     Client[Cliente / Navegador Web / Postman] -->|HTTPS / REST API| LB[Servidor Web / NGINX / Balanceador]
     LB -->|Proxy Reverso| AppServer[Servidor de Aplicaciones - Spring Boot / Java 17 / Apache Tomcat]
-    AppServer -->|Conexión JDBC / TCP 3306| DBServer[(Servidor de Base de Datos MySQL 8.0)]
+    AppServer -->|Conexión JDBC / TCP 3306| DBServer[(Servidor de Base de Datos PostgreSQL 8.0)]
 ```

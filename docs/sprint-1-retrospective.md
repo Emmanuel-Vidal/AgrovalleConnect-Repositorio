@@ -4,7 +4,7 @@
 ## ¿Qué salió bien?
 
 - Se implementó correctamente la arquitectura MVC.
-- Se configuró la persistencia con MySQL y Spring Data JPA.
+- Se configuró la persistencia con PostgreSQL y Spring Data JPA.
 - Se construyeron los módulos principales de usuarios y productos.
 - Se mantuvo una estructura organizada del proyecto.
 - La comunicación del equipo permitió completar las historias priorizadas.

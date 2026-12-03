@@ -1,6 +1,6 @@
 # 🌱 AgroValle Connect
 
-Plataforma desarrollada para conectar agricultores del Valle del Cauca con compradores, facilitando la comercialización de productos agrícolas mediante una arquitectura basada en Spring Boot, MySQL y buenas prácticas de Ingeniería de Software.
+Plataforma desarrollada para conectar agricultores del Valle del Cauca con compradores, facilitando la comercialización de productos agrícolas mediante una arquitectura basada en Spring Boot, PostgreSQL y buenas prácticas de Ingeniería de Software.
 
 ---
 
@@ -75,7 +75,7 @@ graph TD
     Client[Cliente / Postman / Frontend] -->|Peticiones HTTP REST| Controller[Capa Controller / Presentación]
     Controller -->|Delegación de negocio| Service[Capa Service / Lógica de Negocio]
     Service -->|Consultas y Persistencia| Repository[Capa Repository / Spring Data JPA]
-    Repository -->|Mapeo ORM| Database[(Base de Datos MySQL)]
+    Repository -->|Mapeo ORM| Database[(Base de Datos PostgreSQL)]
 ```
 
 ---
@@ -88,7 +88,7 @@ graph TD
 - Spring Boot 3.2.5
 - Spring Data JPA
 - Maven
-- MySQL
+- PostgreSQL
 
 ## Calidad de Software
 
@@ -264,7 +264,7 @@ Incluye:
 
 ✅ Persistencia con Spring Data JPA
 
-✅ Integración con MySQL
+✅ Integración con PostgreSQL
 
 ✅ GitHub Actions funcionando
 

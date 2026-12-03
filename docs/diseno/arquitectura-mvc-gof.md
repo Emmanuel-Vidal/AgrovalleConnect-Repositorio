@@ -18,7 +18,7 @@ El sistema desacopla sus responsabilidades en cuatro capas lógicas bien definid
    * **Componentes:** `UsuarioService`, `ProductoService`, `FleteService`, etc.
 3. **Capa de Persistencia / Repositorios (`repository`)**
 
-   * **Propósito:** Gestionar la comunicación con la base de datos relacional MySQL abstrayendo las consultas SQL mediante interfaces de Spring Data JPA.
+   * **Propósito:** Gestionar la comunicación con la base de datos relacional PostgreSQL abstrayendo las consultas SQL mediante interfaces de Spring Data JPA.
    * **Componentes:** `UsuarioRepository`, `ProductoRepository`, `FleteRepository`, etc.
 4. **Capa de Modelos / Entidades (`model`)**
 
@@ -50,7 +50,7 @@ graph TD
         R[Repositories / Spring Data JPA]
     end
     subgraph "4. Capa de Datos"
-        DB[(Base de Datos MySQL)]
+        DB[(Base de Datos PostgreSQL)]
     end
 
     C -->|Inyecta| S

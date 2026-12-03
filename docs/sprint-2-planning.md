@@ -51,6 +51,6 @@ Implementar los módulos de logística de transporte, coordinación de fletes en
 
 ## ✅ 4. Criterios de Aceptación Técnicos del Sprint (Definition of Done)
 
-* Las nuevas entidades de Fletes y Calificaciones se comunican correctamente con las tablas de la base de datos MySQL.
+* Las nuevas entidades de Fletes y Calificaciones se comunican correctamente con las tablas de la base de datos PostgreSQL.
 * Los endpoints del Sprint 2 responden de forma adecuada a las peticiones del cliente HTTP (Postman / Thunder Client).
 * El código mantiene la arquitectura de 4 capas limpia y sin errores de compilación.

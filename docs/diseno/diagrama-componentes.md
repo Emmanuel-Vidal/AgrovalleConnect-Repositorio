@@ -27,7 +27,7 @@ graph TD
     end
 
     subgraph "Base de Datos"
-        DB[(MySQL Database)]
+        DB[(PostgreSQL Database)]
     end
 
     UC --> US

@@ -3,7 +3,7 @@
 
 ## Objetivo del Sprint
 
-Construir la infraestructura base del backend utilizando Spring Boot, Spring Data JPA y MySQL, además de implementar las funcionalidades esenciales relacionadas con la gestión de usuarios y productos agrícolas.
+Construir la infraestructura base del backend utilizando Spring Boot, Spring Data JPA y PostgreSQL, además de implementar las funcionalidades esenciales relacionadas con la gestión de usuarios y productos agrícolas.
 
 ---
 
@@ -50,7 +50,7 @@ Se implementó:
 ## Entregables Generados
 
 - Arquitectura MVC
-- Persistencia con MySQL
+- Persistencia con PostgreSQL
 - Repositorios JPA
 - Servicios de negocio
 - Endpoints REST principales

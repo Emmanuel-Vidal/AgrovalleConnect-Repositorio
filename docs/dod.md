@@ -16,7 +16,7 @@ Este documento define los criterios de calidad y finalización técnica que debe
    * Se aplican los principios de diseño orientados a objetos y los patrones GoF establecidos en el diseño del sistema.
 3. **Persistencia y Base de Datos:**
 
-   * Las entidades JPA están correctamente mapeadas con anotaciones de Spring y se sincronizan de forma limpia con la base de datos MySQL.
+   * Las entidades JPA están correctamente mapeadas con anotaciones de Spring y se sincronizan de forma limpia con la base de datos PostgreSQL.
 4. **Pruebas de Endpoints:**
 
    * Los endpoints creados en los controladores han sido probados localmente (vía Postman o Thunder Client), validando los códigos de respuesta HTTP correctos (200, 201, 400, 403, 404).

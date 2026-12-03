@@ -10,7 +10,7 @@
 ### Recursos Claves
 
 - Infraestructura Backend en Java/Spring Boot.
-- Base de Datos MySQL relacional.
+- Base de Datos PostgreSQL relacional.
 - Integración de API de pagos (Nequi/PSE).
 
 ### Canales

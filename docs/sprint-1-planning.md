@@ -7,7 +7,7 @@ Este documento detalla la planificación, el objetivo y la descomposición técn
 
 ## 🎯 1. Objetivo del Sprint
 
-Establecer la infraestructura base del backend en Spring Boot, configurar la persistencia relacional con MySQL y desarrollar el núcleo de autenticación, registro de agricultores y publicación inicial de cosechas para garantizar la operatividad de los módulos principales.
+Establecer la infraestructura base del backend en Spring Boot, configurar la persistencia relacional con PostgreSQL y desarrollar el núcleo de autenticación, registro de agricultores y publicación inicial de cosechas para garantizar la operatividad de los módulos principales.
 
 * **Duración del Sprint:** 2 semanas.
 * **Capacidad Planeada:** **9 Story Points** (dentro del rango requerido de 8 a 10 puntos).
@@ -52,5 +52,5 @@ Establecer la infraestructura base del backend en Spring Boot, configurar la per
 ## ✅ 4. Criterios de Aceptación Técnicos del Sprint (Definition of Done)
 
 * El código compila sin errores (`BUILD SUCCESS` en Maven / Spring Boot).
-* Las entidades se mapean correctamente y generan las tablas en MySQL.
+* Las entidades se mapean correctamente y generan las tablas en PostgreSQL.
 * Las pruebas de los endpoints responden con los códigos HTTP esperados (200, 201, 400).

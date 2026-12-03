@@ -13,7 +13,7 @@ sequenceDiagram
     participant Controller as ProductoController
     participant Service as ProductoService
     participant Repo as ProductoRepository
-    participant DB as Base de Datos MySQL
+    participant DB as Base de Datos PostgreSQL
 
     Agricultor->>Controller: POST /api/v1/productos (JSON)
     Controller->>Service: crearProducto(dto)

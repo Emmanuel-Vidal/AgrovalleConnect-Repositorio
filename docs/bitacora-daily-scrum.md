@@ -25,7 +25,7 @@
 ### ¿Qué hice ayer?
 
 - Implementación de entidades y repositorios.
-- Configuración de MySQL.
+- Configuración de PostgreSQL.
 
 ### ¿Qué haré hoy?
 

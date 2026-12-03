@@ -74,7 +74,7 @@ Se realizó:
 ## Entregables Generados
 
 - Backend funcional con Spring Boot.
-- Conexión MySQL operativa.
+- Conexión PostgreSQL operativa.
 - Endpoints REST funcionales.
 - Pipeline CI/CD.
 - Cobertura JaCoCo del 97%.
